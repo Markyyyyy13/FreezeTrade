@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Markyyyyy13/Pet-EGG_Randomizer/refs/heads/main/Pet-EGG_Randomizer"))()
